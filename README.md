@@ -68,3 +68,6 @@ see that a neural network is not magic. It is a stack of simple ideas: multiply 
 add a bias, pass through an activation, measure how wrong the guess is, and nudge every weight
 a little in the direction that reduces the error. Repeat that enough times and the network
 teaches itself to read digits.
+
+<img width="1098" height="660" alt="image" src="https://github.com/user-attachments/assets/68752c8f-1aae-4f7a-80e0-2ce3d46a04cd" />
+
