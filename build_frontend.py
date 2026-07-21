@@ -440,9 +440,12 @@ def build():
             .replace("__TEACHHINT__", "Draw a digit, then click the correct answer. The network "
                      "runs backprop and updates its own weights &mdash; watch the neuron tiles change."))
 
-    with open("digit_draw.html", "w") as f:
-        f.write(html)
-    print(f"Wrote digit_draw.html ({len(html) // 1024} KB). Open it in your browser!")
+    # Write both names: digit_draw.html to open locally, and index.html so the
+    # same page is served at the root of GitHub Pages.
+    for name in ("digit_draw.html", "index.html"):
+        with open(name, "w") as f:
+            f.write(html)
+    print(f"Wrote digit_draw.html and index.html ({len(html) // 1024} KB each).")
 
 
 if __name__ == "__main__":
